@@ -66,21 +66,14 @@ module.exports = {
   langs: {
     en: {
       defaultWelcomeMessage:
-        "✦ 𝐖𝐄𝐋𝐂𝐎𝐌𝐄 𝐓𝐎 𝐎𝐔𝐑 𝐂𝐎𝐌𝐌𝐔𝐍𝐈𝐓𝐘 ✦\n\n" +
-        "🌸 𝐇𝐞𝐲, {userName}! 𝐆𝐥𝐚𝐝 𝐭𝐨 𝐡𝐚𝐯𝐞 𝐲𝐨𝐮 𝐡𝐞𝐫𝐞!\n" +
-        "🏡 𝐘𝐨𝐮'𝐫𝐞 𝐧𝐨𝐰 𝐩𝐚𝐫𝐭 𝐨𝐟: {threadName}\n" +
-        "💫 𝐀 𝐧𝐞𝐰 𝐟𝐚𝐜𝐞, 𝐚 𝐧𝐞𝐰 𝐬𝐭𝐨𝐫𝐲! You're our {memberCount}th member. Make yourself comfortable and enjoy the vibes!\n\n" +
-        "🕒 𝐖𝐢𝐬𝐡𝐢𝐧𝐠 𝐲𝐨𝐮 𝐚 𝐰𝐨𝐧𝐝𝐞𝐫𝐟𝐮𝐥 {timeOfDay}!\n\n" +
-        "📌 𝐑𝐄𝐌𝐈𝐍𝐃𝐄𝐑: ᴋᴇᴇᴘ ɪᴛ ʀᴇꜱᴘᴇᴄᴛꜰᴜʟ, ʙᴇ ᴀᴄᴛɪᴠᴇ & ᴅᴏɴ'ᴛ ꜰᴏʀɢᴇᴛ ᴛᴏ ʀᴇᴀᴅ ᴛʜᴇ ɢʀᴏᴜᴘ ʀᴜʟᴇꜱ!",
+        "Welcome, {userName}!\n" +
+        "{threadName}\n" +
+        "Be respectful & enjoy!",
       botAddedMessage:
-        "🤖 𝐁𝐨𝐭 𝐒𝐮𝐜𝐜𝐞𝐬𝐬𝐟𝐮𝐥𝐥𝐲 𝐀𝐝𝐝𝐞𝐝!\n\n" +
-        "👋 Hello everyone!\n" +
-        "🏡 Group: {threadName}\n" +
-        "👑 Owner: NirZon\n" +
-        "⚙️ Bot Prefix: {prefix}\n\n" +
-        "✨ Thanks for adding me!\n" +
-        "Type {prefix}help to see my commands.\n\n" +
-        "💜 Powered By NirZon"
+        "Thanks for adding me!\n" +
+        "Owner: AraFat\n" +
+        "Prefix: {prefix}\n" +
+        "Type {prefix}help to see commands."
     }
   },
 
@@ -491,7 +484,7 @@ async function createWelcomeCard({
   footerGrad.addColorStop(0.55, "#d8b4fe");
   footerGrad.addColorStop(1, C.pink);
   ctx.fillStyle = footerGrad;
-  ctx.fillText("Powered By NirZon", x + rightW / 2, 755);
+  ctx.fillText("Powered By AraFat", x + rightW / 2, 755);
 
   ctx.textAlign = "right";
   ctx.font = `italic 25px ${SCRIPT}`;
